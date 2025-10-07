@@ -1,0 +1,34 @@
+
+
+[
+{
+    "platillo":"Patacones",
+    "tipo":"Entrada",
+    "precio":15000
+},
+{
+    "platillo":"Cazuela de mariscos",
+    "tipo":"Fuerte",
+    "precio":60000
+},
+{
+    "platillo":"Tarta de queso",
+    "tipo":"postre",
+    "precio":10000
+},
+{
+    "platillo":"Empanadas",
+    "tipo":"entrada",
+    "precio":20000
+},
+{
+    "platillo":"Carne a la Llanera",
+    "tipo":"fuerte",
+    "precio":80000
+},
+{
+    "platillo":"Café",
+    "tipo":"Bebida",
+    "precio":6000
+}
+]
